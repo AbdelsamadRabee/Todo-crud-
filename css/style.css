@@ -1,0 +1,11 @@
+
+.card-task{
+    background-color: #64656b63;
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+.task-text.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
